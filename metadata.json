@@ -1,0 +1,6 @@
+{
+  "name": "CraftGuard Bot Manager",
+  "description": "Beginner-friendly Minecraft Java Edition offline-mode bot manager with ping/TPS monitoring, lag protection, exponential backoff reconnects, and a mobile-friendly dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

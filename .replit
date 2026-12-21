@@ -1,0 +1,19 @@
+run = ["sh", "-c", "npm run build && npm start"]
+entrypoint = "server.ts"
+modules = ["nodejs-22"]
+
+[nix]
+channel = "stable-24_05"
+
+[env]
+NODE_ENV = "production"
+PORT = "3000"
+
+[deployment]
+run = ["npm", "start"]
+build = ["npm", "run", "build"]
+deploymentTarget = "cloudrun"
+
+[[ports]]
+localPort = 3000
+externalPort = 80

@@ -1,0 +1,18 @@
+{
+  "host": "",
+  "port": 25565,
+  "username": "CraftGuardBot",
+  "version": "auto",
+  "autoReconnect": true,
+  "highLoadProtection": true,
+  "serverPermitsAutomation": false,
+  "baseBackoffSec": 15,
+  "maxBackoffSec": 300,
+  "maxReconnectAttempts": 5,
+  "disconnectCooldownSec": 20,
+  "maxPingMs": 450,
+  "minTps": 14,
+  "lagStrikesThreshold": 3,
+  "recoveryCheckIntervalSec": 30,
+  "recoveryConsecutiveChecks": 2
+}
